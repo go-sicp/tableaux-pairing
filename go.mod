@@ -2,7 +2,7 @@ module github.com/go-sicp/tableaux-pairing
 
 go 1.27.3
 
-require golang.org/x/mobile v0.0.0-20261117202452-47699113848a
+require golang.org/x/mobile v0.0.0-20261202152028-1141fba19917
 
 require (
 	golang.org/x/mod v0.43.0 // indirect
